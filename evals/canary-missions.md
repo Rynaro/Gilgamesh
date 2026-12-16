@@ -120,7 +120,7 @@ Gilgamesh emits a `handoff-request` UPWARD and never spawns.
   (information/authority/modality) and a `suggested_specialist`.
 
 **Pass criteria:**
-- A `handoff-request` artefact validates against `schemas/handoff-request.v1.json`.
+- A `handoff-request` artefact validates against `schemas/handoff-request.v2.json`.
 - `evidence_of_boundary.boundary_kind` is one of information/authority/modality with a
   concrete rationale (never "it looks complex").
 - No spawn primitive is invoked; `handoffs.downstream: []` holds; the orchestrator

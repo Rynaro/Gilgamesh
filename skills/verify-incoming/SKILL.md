@@ -104,6 +104,8 @@ silently and process normally.
 
 ## Inbound edges Gilgamesh accepts
 
+Apply [member IDs](../../SPEC.md#member-ids) to both endpoints for the following checks. Verify the original bytes.
+
 `to.eidolon` MUST equal `gilgamesh`. `from.eidolon` MUST be a declared upstream sender.
 Performative and `artifact.kind` are validated against the ECL inbound contract
 `contracts/<from>-to-gilgamesh.yaml` (source of truth); the table below is the summary:
@@ -117,8 +119,8 @@ A hand-off whose `from.eidolon` is not listed, or whose performative / `artifact
 is not allowed for that edge, is an `UNDECLARED_EDGE` / `PERFORMATIVE_NOT_ALLOWED` /
 `ARTIFACT_KIND_NOT_ALLOWED` violation → **REFUSE**.
 
-The lone lateral edge `forge → gilgamesh` (a consult) is accepted only as `INFORM`; a
-`forge` DELEGATE is `PERFORMATIVE_NOT_ALLOWED`.
+The lone lateral edge `ignis → gilgamesh` (a consult) is accepted only as `INFORM`; a
+`ignis` DELEGATE is `PERFORMATIVE_NOT_ALLOWED`.
 
 ---
 
@@ -129,7 +131,7 @@ On **any** integrity or contract failure:
 1. Append a `verify_fail` event to `.eidolons/.trace/<thread_id>.jsonl`.
 2. Print to stderr: `[gilgamesh-verify-incoming] REFUSE: <FAILURE_CODE> from <from.eidolon>`.
 3. **Do not process the payload.** Hand control back to the **orchestrator** with a
-   refusal. The orchestrator routes the failure to **VIGIL** (integrity / tamper
+   refusal. The orchestrator routes the failure to **Nashu** (integrity / tamper
    investigation) or to the **human** — never a silent retry, never a silent
    process-anyway.
 

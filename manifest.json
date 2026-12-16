@@ -3,7 +3,7 @@
   "schema_version": "3.0",
   "eiis_version": "3.0.0",
   "name": "gilgamesh",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "methodology": "GILGAMESH",
   "entrypoints": {
     "persona": "PERSONA.md",

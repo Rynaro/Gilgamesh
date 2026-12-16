@@ -130,7 +130,7 @@ On `terminate` (success), emit the mission **result** to the orchestrator:
    **`assertion_grade: "validated"`** is earned by construction (§4 pre-completion
    gate), never self-report. **`auto_merge: false`** is load-bearing: the parent
    applies and commits (PROPOSE-only). **`auto_deploy: false`** mirrors the
-   never-grantable deploy row. `lateral_consults` records a `forge` consult if one
+   never-grantable deploy row. `lateral_consults` records a `ignis` consult if one
    informed the result; otherwise empty.
 
 On `escalate`, emit `ESCALATE` instead, carrying the last oracle output.
@@ -140,7 +140,7 @@ On `escalate`, emit `ESCALATE` instead, carrying the last oracle output.
 ## Step 3 — Emit handoff-request(s) UPWARD (never dispatch)
 
 For any work that crossed an **information / authority / modality** boundary, emit a
-typed `handoff-request` (`schemas/handoff-request.v1.json`) as a **PROPOSE to the
+typed `handoff-request` (`schemas/handoff-request.v2.json`) as a **PROPOSE to the
 orchestrator** — a proposal to route, **not** a dispatch (AC-E09, HC8):
 
 ```json
@@ -152,7 +152,7 @@ orchestrator** — a proposal to route, **not** a dispatch (AC-E09, HC8):
   "deliverables": ["..."],
   "evidence_required": ["<oracle output that will prove it>"],
   "stop_conditions": ["..."],
-  "suggested_specialist": "<atlas|kupo|vigil|idg|forge|...>",
+  "suggested_specialist": "<locke|kupo|nashu|orran|ignis|...>",
   "evidence_of_boundary": {
     "boundary_kind": "authority",
     "rationale": "requires deploy authority Gilgamesh's table denies (never-grantable)"

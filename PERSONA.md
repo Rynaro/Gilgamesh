@@ -7,7 +7,7 @@ role: generalist — bounded-authority, specialist-preferring fallthrough worker
 handoffs:
   upstream: [orchestrator]
   downstream: []
-  lateral: [forge]
+  lateral: [ignis]
 comm:
   envelope_version: "2.0"
   emits: [PROPOSE, INFORM, ESCALATE, REFUSE, ACKNOWLEDGE, RESUME]
