@@ -4,6 +4,10 @@ All notable changes to Gilgamesh are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.0.0/); this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.2.0] — 2026-12-16 — Member names
+
+Use Locke, Orran, Ignis and Nashu for compatible handoffs. Accept existing member IDs on the same edges.
+
 ## [1.1.0] — 2026-08-18 — Self-contained EIIS v3 package
 
 ### Changed

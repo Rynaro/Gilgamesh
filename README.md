@@ -100,7 +100,7 @@ Gilgamesh/
 │   └── esl-hop.md                    # ESL lifecycle hop — Gilgamesh as MAKER (opt-in)
 ├── schemas/
 │   ├── taskstate.v1.json             # Structured TaskState (audit record)
-│   ├── handoff-request.v1.json       # Typed upward delegation contract
+│   ├── handoff-request.v2.json       # Typed upward delegation contract
 │   ├── mission-contract.v1.json      # Inbound mission-contract (consumed)
 │   ├── capability-authority.v1.json  # Six-row authority table (default/escalation)
 │   ├── ecl-envelope.v1.json          # Vendored ECL envelope schema (v1 — §7.3 window)

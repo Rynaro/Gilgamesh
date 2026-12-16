@@ -40,13 +40,13 @@ fallthrough branch.
 
 | If the mission is… | REFUSE and suggest |
 |---|---|
-| a read-only discovery / scout | `atlas` |
+| a read-only discovery / scout | `locke` |
 | a plan / spec authoring campaign | `ramza` |
 | a loop-native coding campaign (implement feature end-to-end) | `vivi` |
 | a localized ≤2-file verifier-backed micro-edit | `kupo` |
-| a root-cause / defect hunt | `vigil` |
-| a decision record / trade-off adjudication | `forge` |
-| a document / long-form artefact | `idg` |
+| a root-cause / defect hunt | `nashu` |
+| a decision record / trade-off adjudication | `ignis` |
+| a document / long-form artefact | `orran` |
 
 - **Clean specialist fit** → `REFUSE{SPECIALIST_FIT, suggested_specialist: <name>}`.
 - **Underspecified / ambiguous target** → `REFUSE{UNDERSPECIFIED}` (the orchestrator
